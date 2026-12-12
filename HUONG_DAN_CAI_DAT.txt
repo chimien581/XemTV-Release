@@ -1,0 +1,88 @@
+================================================================================
+                      XEM TIVI SMART - BẢN NÂNG CẤP MỚI
+                        Tác giả: Nguyễn Chí Miền
+================================================================================
+
+Tên ứng dụng sau khi cài đặt: "Xem TiVi"
+Phiên bản: Mới nhất (8 giọng thuyết minh chuyên nghiệp đa sắc thái, phát âm thanh
+thuyết minh thuần mượt không chèn chữ phụ đề trên màn hình, tách âm thanh AI &
+chỉnh Volume âm gốc, tối ưu chống văng/đứng trên Mbox & Smart TV).
+
+CÁC TÍNH NĂNG VỪA NÂNG CẤP:
+1. Tích hợp 8 Giọng Thuyết Minh Chuyên Nghiệp (Nam/Nữ/MC/Cổ Trang/Hoạt Hình):
+   - Mai Phương (Nữ Truyền Cảm • Phim Tình Cảm)
+   - Minh Quân (Nam Trầm Ấm • Hành Động / Chiếu Rạp)
+   - Hoàng Nam (MC Truyền Hình • Tài Liệu / Chính Kịch)
+   - Thiên Bảo (Nam Hào Hùng • Cổ Trang / Kiếm Hiệp)
+   - Ngọc Hà (Nữ Tươi Sáng • Phim Hàn / Thanh Xuân)
+   - Bảo Anh (Tươi Trẻ • Hoạt Hình / Anime)
+   - Thu Thảo (Nữ Sắc Sảo • Kinh Dị / Trinh Thám)
+   - Tuấn Kiệt (Nam Thân Thiện • Hài Hước / Gia Đình)
+   * Tích hợp bộ xử lý cao độ & tốc độ thực trên Android MediaPlayer (PlaybackParams
+     setPitch & setSpeed) giúp giọng nam/nữ khác biệt rõ rệt ngay cả khi dùng miễn phí,
+     và mở khóa thêm 8 giọng Studio AI tự nhiên khi nhập Gemini API Key miễn phí.
+
+2. Đọc thuyết minh đầy đủ trọn nội dung & khớp nhịp thoại phim:
+   - Hàng đợi nối tiếp giữ trọn tới 4 câu thoại liên hoàn không bỏ sót lời nhân vật, kết hợp tự co giãn tốc độ khớp thời lượng thoại (`targetMaxMs`) và loại bỏ khoảng lặng cuối file MP3.
+   - Tự thử lại ngay tại chỗ nếu mạng AI chậm/lỗi tạm thời và giữ vùng đệm 28 giây phía trước để đọc xuyên suốt không ngắt quãng.
+
+3. Tuỳ chọn linh hoạt Engine Giọng & API Key AI nghe lời thoại chuẩn theo nội dung phim:
+   - Kiểu giọng: "Siêu Nhanh Khớp Thoại" (~0.2s không trễ, miễn phí, 8 sắc thái nam/nữ) HOẶC "Studio AI Gemini 3.8" (truyền cảm cao cấp bằng API Key).
+   - Chế độ dùng API Key AI nghe thoại trực tiếp: Tự động (khi thiếu phụ đề) / Luôn dùng AI nghe trực tiếp / Tắt AI nghe thoại (chỉ phụ đề).
+   - Dịch ngữ cảnh theo cốt truyện, thể loại, quốc gia & mạch thoại trước đó + nối âm thanh 2.2s giữa các phân đoạn M3U8 giúp đúng xưng hô nhân vật và không sót câu.
+   - Màn hình phim sạch 100%, không chèn dòng chữ phụ đề trên video.
+
+4. Chống đứng app khi xem TV lâu + Thuyết minh chỉ trong Kho Phim Miễn Phí:
+   - Tự động giám sát & khôi phục luồng TV trực tiếp khi nghẽn CDN/đứng hình (`_playbackWatchdogTimer`), mở rộng `largeHeap`, timeout giải phóng bộ giải mã video và giữ tiêu điểm điều khiển từ xa (D-pad) ổn định không kẹt phím.
+   - Kênh TV trực tiếp giữ nguyên âm thanh gốc 100%; trong Kho Phim hỗ trợ nút
+     (- Âm gốc +) 0%-100%, tua -15s/+15s, tạm dừng TV nền và chống văng app.
+
+5. Mở rộng Kho Phim Miễn Phí & Nguồn Phim YouTube 4K / Full HD:
+   - Tích hợp nguồn phim miễn phí chất lượng cao từ YouTube (13 chuyên mục: Phim 4K Siêu Nét, Phim Lẻ HD Thuyết Minh, Phim Bộ Trọn Bộ Playlist, Chiếu Rạp Việt Nam, Hành Động Võ Thuật, Cổ Trang, Châu Tinh Trì, Hoạt Hình Anime, Bom Tấn Quốc Tế...), tự động phát qua DASH 1080p/720p/4K mượt mà trên Mbox & Smart TV (không quảng cáo, có MP4 dự phòng).
+   - Bổ sung mục Tổng Hợp Đa Nguồn (KKPhim + YouTube 4K + Nguồn C), mở rộng hàng chục chuyên mục KKPhim & Nguồn C (Chiếu Rạp, TV Shows, Phim 2025/2026, Võ Thuật, Việt Nam, Nhật Bản, Thái Lan...) cùng bộ lọc theo nguồn và tìm kiếm song song đa nguồn.
+   - Hỗ trợ lấy phụ đề đóng trực tiếp từ YouTube phục vụ Thuyết Minh AI đối với phim nước ngoài.
+
+6. Tự Động Mở Xem TiVi Khi Bật Mbox:
+   - Tích hợp `BootReceiver` (tự khởi chạy ngay khi bật nguồn Mbox) + tự động chờ kết nối Wi-Fi khi khởi động.
+   - Có tùy chọn trong "Cài Đặt Mbox & Logo": bật/tắt tự mở khi cấp nguồn, cấp quyền mở trên nền (Android 10+), hoặc đặt Xem TiVi làm Màn hình chính Mbox (Home Launcher).
+
+7. Tối Ưu Tốc Độ & Chống Đứng Lag Chuyên Biệt Cho Mbox (1GB–2GB RAM):
+   - Tái sử dụng kết nối HTTP Keep-Alive (`HttpClientPool`), giải mã JSON đa luồng trên Background Isolate (`compute`) để lướt kho phim & playlist không giật khung hình.
+   - Giới hạn bộ nhớ ảnh poster (20MB / 72 ảnh), xóa cache ảnh ngay khi chuyển mục, giảm phạm vi pre-decode lưới phim & danh sách kênh (`itemExtent`, `RepaintBoundary`), ưu tiên luồng <=30fps trên Mbox, giải phóng bộ giải mã video nền khi thiếu RAM và rút ngắn timeout chuyển kênh nhanh gấp 3 lần.
+
+8. Sửa Lỗi Tự Load Lại Trên Phim YouTube, Chống Văng App (OOM) & Tự Chuyển Tập Phim Bộ:
+   - Chặn tải nhầm file video MP4/YouTube dung lượng lớn vào bộ nhớ tách âm thanh AI (`HlsAudioExtractor` giới hạn streaming <= 2MB cho playlist M3U8 và bỏ qua MP4/googlevideo), giới hạn cache ảnh 12MB/48 ảnh để giữ RAM nhẹ ổn định dưới 100MB trên Mbox 824MB RAM.
+   - Chỉ hiển thị các tùy chọn luồng YouTube ổn định không bị giới hạn 403 sau 60s, lưu mốc thời gian phát `_savedMovieResumePos` + xác minh tua lại sau khi play để không bao giờ load lại phim từ `00:00`, và nới lỏng watchdog cho phim VOD (theo dõi tiến độ buffer trước khi can thiệp).
+   - Hỗ trợ tự động đếm ngược 3 giây và chuyển tiếp sang **Tập 2 → Tập 3 → ...** khi hết tập (áp dụng cho cả KKPhim, Nguồn C và Phim Bộ Playlist YouTube), kèm nút **Tập Trước / Tập Tiếp** ngay trên thanh điều khiển phim.
+
+9. Điều Khiển & Tuỳ Chọn Bằng Giọng Nói Trong Kho Phim (More Video):
+   - Nút **"Chọn Giọng Nói"** (hoặc phím Micro / Search trên remote) cho phép tìm kiếm và điều khiển rảnh tay ngay trong Kho Phim Miễn Phí (`MovieCatalogModal`), hỗ trợ cả `SpeechRecognizer` hệ thống và micro trực tiếp trên Mbox (không cần Google Assistant).
+   - Các lệnh giọng nói hỗ trợ: tìm tên phim/diễn viên (*"Tìm phim Châu Tinh Trì trên YouTube"*), chuyển nguồn (*"Nguồn YouTube"*, *"KKPhim"*, *"Nguồn C"*), chọn chuyên mục (*"Phim Chiếu Rạp"*, *"Hoạt Hình"*, *"Phim Bộ"*), chọn nhanh theo số thẻ (`#1`, `#2`... -> *"Mở phim số 1"*), chọn tập/server (*"Tập 2"*, *"Tập cuối"*, *"Thuyết minh"*, *"Phát ngay"*), và *"Bật/Tắt thuyết minh"*, *"Quay lại"*, *"Đóng kho phim"*.
+
+10. Hình Trong Hình (Picture-in-Picture / PiP):
+   - Khi đang xem TV, Phim hoặc hát Karaoke và bạn bấm **nút Home** để thoát ra màn hình chính hoặc chuyển sang ứng dụng khác, video tự động thu nhỏ thành **cửa sổ nổi ở góc màn hình** và phát tiếp mượt mà (có nút **Tạm dừng / Phát tiếp** và **Chuyển tiếp** ngay trên khung PiP, hỗ trợ Android 8+ / 12+ Seamless PiP).
+   - Có nút **"Thu nhỏ"** ngay trên thanh điều khiển trên cùng và mục bật/tắt tự động PiP trong **Cài đặt & Logo** (kèm hướng dẫn chi tiết các tính năng & lời chúc từ tác giả).
+
+11. Tab Karaoke YouTube Chuyên Biệt (Tìm Trước Trực Tiếp & Giọng Nói):
+   - Ngay trong **Kho Phim Miễn Phí**, tab **"Karaoke YouTube"** tổng hợp 9 chuyên mục phong phú: *Nhạc Trẻ Hot, Bolero Trữ Tình, Song Ca Nam Nữ, Remix Sôi Động, Dân Ca Quê Hương, Nhạc Hoa Lời Việt, Acoustic Tone Nam/Nữ, Thiếu Nhi, Liên Khúc Chọn Lọc*.
+   - **Chọn bài 1 chạm ("Hát Ngay")** hoặc nhấn **`+ Chờ`** để **tìm trước nhiều bài hát vào Hàng Chờ (`KaraokeQueueService`)** và tự động chuyển tiếp nối đuôi mượt mà (`Bài Trước / Bài Tiếp`).
+   - Hỗ trợ đầy đủ lệnh giọng nói Karaoke (*"Mở tab Karaoke"*, *"Karaoke Bolero"*, *"Tìm bài Duyên Phận"*, *"Hát bài số 1"*, *"Chọn trước bài số 2"*, *"Thêm bài Cắt đôi nỗi sầu vào hàng chờ"*, *"Hát hàng chờ"*, *"Xóa hàng chờ"*), tự động giữ **100% âm thanh nhạc gốc** (không chèn giọng thuyết minh phim khi đang hát).
+
+12. Quản Lý Danh Sách Kênh & Tự Ẩn Menu:
+   - Trên mỗi dòng kênh trong **Menu Danh Sách Kênh (`QuickChannelDrawer`)** có nút **xóa từng kênh riêng lẻ** (`🗑`) và nút **"Khôi phục mặc định"** ngay phía trên danh sách kênh (lấy lại toàn bộ danh sách kênh gốc).
+   - Trước khi thực hiện Xóa hoặc Khôi phục đều hiển thị **hộp thoại hỏi xác nhận**; chỉ thực hiện khi người dùng chọn chấp nhận.
+   - Menu Danh Sách Kênh **tự động ẩn sau 1 phút không thao tác** (mọi thao tác chạm, cuộn, tìm kiếm hoặc bấm phím D-pad đều tự động gia hạn lại 1 phút).
+
+13. Hẹn Giờ Tắt App Hoặc Tắt Cả Smart TV / Mbox:
+   - Nút **"Hẹn Giờ"** ngay trên thanh điều khiển trên cùng cho phép chọn mốc **15 / 30 / 45 / 60 / 90 / 120 phút** hoặc **tuỳ chỉnh từ 1–480 phút**.
+   - Hỗ trợ 2 chế độ: **"Chỉ Tắt App Xem TiVi"** (dừng phát & thoát ứng dụng) hoặc **"Tắt Cả TV / Mbox & App"** (đưa Mbox / Smart TV vào chế độ nghỉ tắt màn hình qua quyền Quản trị thiết bị `DeviceAdmin` & HDMI-CEC rồi đóng app).
+   - Hiển thị **cảnh báo 15 giây cuối** ở góc màn hình để gia hạn nhanh **`+15 phút`** hoặc **Hủy**.
+
+--------------------------------------------------------------------------------
+DANH SÁCH FILE APK TRONG THƯ MỤC "caidattv":
+--------------------------------------------------------------------------------
+1. XemTV-Universal.apk - [KHUYÊN DÙNG cho mọi TV / Box / Điện thoại]
+2. XemTV-Mbox-armeabi-v7a-32bit.apk - [Riêng cho Mbox 32-bit]
+3. XemTV-SmartTV-arm64-v8a-64bit.apk - [Smart TV Android 64-bit]
+4. XemTV-x86_64.apk - [Giả lập Android / Intel/AMD]
+================================================================================
