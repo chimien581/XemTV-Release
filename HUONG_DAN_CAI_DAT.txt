@@ -78,6 +78,10 @@ CÁC TÍNH NĂNG VỪA NÂNG CẤP:
    - Hỗ trợ 2 chế độ: **"Chỉ Tắt App Xem TiVi"** (dừng phát & thoát ứng dụng) hoặc **"Tắt Cả TV / Mbox & App"** (đưa Mbox / Smart TV vào chế độ nghỉ tắt màn hình qua quyền Quản trị thiết bị `DeviceAdmin` & HDMI-CEC rồi đóng app).
    - Hiển thị **cảnh báo 15 giây cuối** ở góc màn hình để gia hạn nhanh **`+15 phút`** hoặc **Hủy**.
 
+14. Tự Động Kiểm Tra & Tải Cập Nhật Trong App (Auto-Update):
+   - Khi mở ứng dụng, app tự động kiểm tra phiên bản mới nhất trên GitHub Releases (`chimien581/XemTV-Release`) hoặc bạn có thể vào **Cài đặt & Logo → CẬP NHẬT ỨNG DỤNG** để bấm **"Kiểm Tra Cập Nhật"**.
+   - Tự động chọn đúng gói APK phù hợp với kiến trúc CPU của thiết bị (`armeabi-v7a`, `arm64-v8a`, `x86_64`, hoặc `Universal`), tải về kèm thanh tiến trình trực tiếp và mở trình cài đặt Android ngay trong app.
+
 --------------------------------------------------------------------------------
 DANH SÁCH FILE APK TRONG THƯ MỤC "caidattv":
 --------------------------------------------------------------------------------
